@@ -106,11 +106,13 @@ nav a:hover {
    APRESENTAÇÃO
 ===================================== */
 
+
 .hero {
-    background: linear-gradient(120deg, #10294e, #244d85);
+    background: linear-gradient(120deg, #21113F, #59348F);
     color: white;
     padding: 85px 0;
 }
+
 
 .hero-conteudo {
     display: grid;
