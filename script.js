@@ -67,9 +67,9 @@ foco.addEventListener("click", function () {
 
 });
 
-// =====================================
+// 
 // RESTAURAR CONFIGURAÇÕES
-// =====================================
+// 
 
 resetar.addEventListener("click", function () {
 
