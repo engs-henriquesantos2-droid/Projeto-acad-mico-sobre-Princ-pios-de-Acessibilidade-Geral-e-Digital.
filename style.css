@@ -625,3 +625,133 @@ body.destacar-foco :focus-visible {
         font-size: 12px;
     }
 }
+
+/* =====================================
+   NOVA ESTRUTURA COM MENU LATERAL
+===================================== */
+
+body {
+    padding-left: 250px;
+}
+
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    background: #21113F;
+    border: none;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.logo span {
+    color: #B99AEF;
+}
+
+.subtitulo-menu {
+    color: #C7B7DF;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.cabecalho nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cabecalho nav a {
+    color: #D8CDEB;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.cabecalho nav a:hover,
+.cabecalho nav a.ativo {
+    background: #8052D6;
+    color: #ffffff;
+}
+
+.menu-rodape {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #493568;
+    color: #BBAAD4;
+    font-size: 12px;
+}
+
+/* Ajuste do conteúdo principal */
+
+main {
+    width: 100%;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    body {
+        padding-left: 200px;
+    }
+
+    .cabecalho {
+        width: 200px;
+        padding: 25px 15px;
+    }
+
+    .cabecalho nav a {
+        font-size: 12px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+    body {
+        padding-left: 0;
+    }
+
+    .cabecalho {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 18px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .subtitulo-menu {
+        margin-bottom: 15px;
+    }
+
+    .cabecalho nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .cabecalho nav a {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .menu-rodape {
+        display: none;
+    }
+}

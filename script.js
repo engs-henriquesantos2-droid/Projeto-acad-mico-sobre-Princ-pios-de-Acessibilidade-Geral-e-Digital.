@@ -85,3 +85,30 @@ resetar.addEventListener("click", function () {
 
 });
 
+
+// Destacar a opção do menu conforme a seção visualizada
+
+const secoes = document.querySelectorAll("main section[id]");
+const linksMenu = document.querySelectorAll(".cabecalho nav a");
+
+window.addEventListener("scroll", function () {
+    let secaoAtual = "";
+
+    secoes.forEach(function (secao) {
+        const posicao = secao.offsetTop - 150;
+
+        if (window.scrollY >= posicao) {
+            secaoAtual = secao.id;
+        }
+    });
+
+    linksMenu.forEach(function (link) {
+        link.classList.remove("ativo");
+
+        if (link.getAttribute("href") === "#" + secaoAtual) {
+            link.classList.add("ativo");
+        }
+    });
+});
+
+
