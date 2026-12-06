@@ -1,0 +1,617 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+:root {
+    --azul: #173b70;
+    --azul-escuro: #10294e;
+    --roxo: #7556d9;
+    --fundo: #ffffff;
+    --fundo-secundario: #f3f5fa;
+    --texto: #263247;
+    --texto-suave: #586579;
+    --borda: #e1e6ef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    background: #ffffff;
+    border-bottom: 1px solid var(--borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topo {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--azul);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--roxo);
+}
+
+nav {
+    display: flex;
+    gap: 23px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--roxo);
+}
+
+/* =====================================
+   APRESENTAÇÃO
+===================================== */
+
+.hero {
+    background: linear-gradient(120deg, #10294e, #244d85);
+    color: white;
+    padding: 85px 0;
+}
+
+.hero-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--roxo);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero .etiqueta {
+    color: #c8baff;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 53px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: #e1e9f5;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px #00000035;
+}
+
+.botao-principal {
+    display: inline-block;
+    padding: 13px 27px;
+    background: var(--roxo);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background: #6041c5;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   FERRAMENTAS DE ACESSIBILIDADE
+===================================== */
+
+.acessibilidade {
+    background: var(--fundo-secundario);
+    padding: 25px 0;
+    border-bottom: 1px solid var(--borda);
+}
+
+.ferramentas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.ferramentas h2 {
+    font-size: 17px;
+    color: var(--azul);
+}
+
+.controles {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.controles button {
+    padding: 9px 13px;
+    border: 1px solid var(--azul);
+    background: white;
+    color: var(--azul);
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.controles button:hover,
+.controles button[aria-pressed="true"] {
+    background: var(--azul);
+    color: white;
+}
+
+/* =====================================
+   SEÇÕES
+===================================== */
+
+.secao {
+    padding: 85px 0;
+}
+
+.secao-alternativa {
+    background: var(--fundo-secundario);
+}
+
+.titulo-secao {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.titulo-secao h2 {
+    font-size: clamp(27px, 4vw, 37px);
+    line-height: 1.3;
+    color: var(--azul);
+    margin-bottom: 15px;
+}
+
+.titulo-secao p {
+    color: var(--texto-suave);
+}
+
+/* =====================================
+   CONTEÚDO COM IMAGENS
+===================================== */
+
+.conteudo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.imagem-secao img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.texto-secao h3 {
+    color: var(--azul);
+    font-size: 22px;
+    margin-bottom: 12px;
+    margin-top: 20px;
+}
+
+.texto-secao h3:first-child {
+    margin-top: 0;
+}
+
+.texto-secao p {
+    color: var(--texto-suave);
+    margin-bottom: 15px;
+}
+
+.lista {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.lista li {
+    padding: 9px 0 9px 28px;
+    border-bottom: 1px solid var(--borda);
+    position: relative;
+}
+
+.lista li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--roxo);
+    font-weight: bold;
+}
+
+/* =====================================
+   CARDS
+===================================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #172b4d15;
+}
+
+.icone {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--azul);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--texto-suave);
+}
+
+.texto-final {
+    background: #edf0ff;
+    border-left: 5px solid var(--roxo);
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 45px;
+}
+
+.texto-final h3 {
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.texto-final p {
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   REFERÊNCIAS
+===================================== */
+
+.referencias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.referencias article {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+.referencias h3 {
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.referencias p {
+    color: var(--texto-suave);
+    margin-bottom: 18px;
+}
+
+.referencias a {
+    color: var(--roxo);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.referencias a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    background: var(--azul-escuro);
+    color: white;
+    text-align: center;
+    padding: 45px 0;
+}
+
+.rodape h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.rodape p {
+    color: #d2dced;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* =====================================
+   RECURSO: ALTO CONTRASTE
+===================================== */
+
+body.alto-contraste {
+    --fundo: #000000;
+    --fundo-secundario: #111111;
+    --texto: #ffffff;
+    --texto-suave: #ffffff;
+    --azul: #ffff00;
+    --azul-escuro: #000000;
+    --roxo: #ffff00;
+    --borda: #ffffff;
+    background: #000000;
+    color: #ffffff;
+}
+
+body.alto-contraste .cabecalho,
+body.alto-contraste .card,
+body.alto-contraste .referencias article,
+body.alto-contraste .controles button {
+    background: #000000;
+    color: #ffffff;
+    border-color: #ffff00;
+}
+
+body.alto-contraste nav a,
+body.alto-contraste .logo,
+body.alto-contraste .titulo-secao h2,
+body.alto-contraste .texto-secao h3,
+body.alto-contraste .card h3,
+body.alto-contraste .referencias h3,
+body.alto-contraste .ferramentas h2,
+body.alto-contraste .referencias a,
+body.alto-contraste .texto-final h3 {
+    color: #ffff00;
+}
+
+body.alto-contraste .hero,
+body.alto-contraste .rodape {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.alto-contraste .hero p,
+body.alto-contraste .rodape p {
+    color: #ffffff;
+}
+
+body.alto-contraste .texto-final {
+    background: #111111;
+    border-color: #ffff00;
+}
+
+body.alto-contraste .botao-principal {
+    background: #ffff00;
+    color: #000000;
+}
+
+body.alto-contraste .controles button[aria-pressed="true"],
+body.alto-contraste .controles button:hover {
+    background: #ffff00;
+    color: #000000;
+}
+
+/* =====================================
+   DESTAQUE DE NAVEGAÇÃO
+===================================== */
+
+body.destacar-foco :focus-visible {
+    outline: 4px solid #ff9800 !important;
+    outline-offset: 5px !important;
+    border-radius: 4px;
+}
+
+:focus-visible {
+    outline: 3px solid #7556d9;
+    outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVIDADE - TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .topo {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-conteudo,
+    .conteudo-duplo {
+        gap: 30px;
+    }
+
+    .hero-imagem img {
+        height: 290px;
+    }
+
+    .imagem-secao img {
+        height: 320px;
+    }
+
+    .ferramentas {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .topo {
+        gap: 12px;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-conteudo,
+    .conteudo-duplo {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-imagem img {
+        height: 240px;
+    }
+
+    .secao {
+        padding: 55px 0;
+    }
+
+    .titulo-secao {
+        margin-bottom: 30px;
+    }
+
+    .imagem-secao img {
+        height: 250px;
+    }
+
+    .cards,
+    .referencias {
+        grid-template-columns: 1fr;
+    }
+
+    .controles {
+        width: 100%;
+    }
+
+    .controles button {
+        flex: 1 1 130px;
+    }
+
+    .texto-final {
+        padding: 20px;
+    }
+}
+
+/* =====================================
+   CELULARES PEQUENOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .controles button {
+        font-size: 12px;
+    }
+}
