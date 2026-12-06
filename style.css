@@ -342,13 +342,15 @@ nav a:hover {
     color: var(--texto-suave);
 }
 
+
 .texto-final {
-    background: #edf0ff;
-    border-left: 5px solid var(--roxo);
+    background: #F0E8FC;
+    border-left: 5px solid #8052D6;
     border-radius: 10px;
     padding: 30px;
     margin-top: 45px;
 }
+
 
 .texto-final h3 {
     color: var(--azul);
